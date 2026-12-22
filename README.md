@@ -1,0 +1,1 @@
+﻿# GitPractice. Мақсаты: Git үйрену
